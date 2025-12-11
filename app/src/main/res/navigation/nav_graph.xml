@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.zd7_v4.LoginFragment"
+        android:label="Вход">
+        <action
+            android:id="@+id/action_login_to_role"
+            app:destination="@id/roleSelectionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/roleSelectionFragment"
+        android:name="com.example.zd7_v4.RoleSelectionFragment"
+        android:label="Выбор роли">
+        <action
+            android:id="@+id/action_role_to_main"
+            app:destination="@id/mainLibraryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/readerBooksFragment"
+        android:name="com.example.zd7_v4.ReaderBooksFragment"
+        android:label="Мои книги" />
+
+    <fragment
+        android:id="@+id/bookManagementFragment"
+        android:name="com.example.zd7_v4.BookManagementFragment"
+        android:label="Управление книгами">
+        <action
+            android:id="@+id/action_manage_to_issue_book"
+            app:destination="@id/issueBookFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editBookFragment"
+        android:name="com.example.zd7_v4.EditBookFragment"
+        android:label="Редактировать книгу">
+        <argument
+            android:name="bookId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/issueBookFragment"
+        android:name="com.example.zd7_v4.IssueBookFragment"
+        android:label="Выдать книгу" />
+
+    <fragment
+        android:id="@+id/mainLibraryFragment"
+        android:name="com.example.zd7_v4.MainLibraryFragment"
+        android:label="Библиотека">
+        <action
+            android:id="@+id/action_main_to_reader_books"
+            app:destination="@id/readerBooksFragment" />
+        <action
+            android:id="@+id/action_main_to_manage_books"
+            app:destination="@id/bookManagementFragment" />
+        <action
+            android:id="@+id/action_main_to_edit_book"
+            app:destination="@id/editBookFragment" />
+        <action
+            android:id="@+id/action_main_to_issue_book"
+            app:destination="@id/issueBookFragment" />
+    </fragment>
+
+</navigation>

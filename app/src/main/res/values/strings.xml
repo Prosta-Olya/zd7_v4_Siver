@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">zd7_v4</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome!"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="sign">Войти</string>
+    <string name="password">Пароль</string>
+    <string name="email">Email</string>
+    <string name="input">Вход в библиотеку</string>
+    <string name="save">Сохранить</string>
+    <string name="electr">Электронная версия</string>
+    <string name="name">Название книги</string>
+    <string name="red">Редактировать книгу</string>
+    <string name="add">Добавить книгу</string>
+    <string name="my_books">Мои книги</string>
+    <string name="choice">Выберите роль</string>
+    <string name="libririan">Библиотекарь</string>
+    <string name="teacher">Преподаватель</string>
+    <string name="student">Студент</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="edit">Ред.</string>
+    <string name="text">Здесь будут отображаться книги, взятые вами.</string>
+</resources>
